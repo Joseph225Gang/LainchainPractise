@@ -13,6 +13,7 @@ def get_available_time_slots(
 ) -> list[str]:
      """Check calendar availability for given attendees on a specific date."""
      # Stub: In practise, this would qury calendar APIs
+     print("calendar_agent's tool: get_available_time_slit is called")
      return ["09:00", "14:00", "16:00"]
 
 @tool
@@ -25,6 +26,7 @@ def create_calendar_event(
 ) -> str:
    """Create a calendar event. Requires exact ISO datetime format."""
    # Stub: In practice, this would call Google Calendar API, Outlook API, etc.
+   print("calendar_agent's tool: create_calendar_event is called")
    return f"Event created: {title} from {start_time} to {end_time} with {len(attendees)}attendees"
 
 

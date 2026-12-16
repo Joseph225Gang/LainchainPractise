@@ -22,6 +22,7 @@ def send_email(
 ) -> str:
     """Send an email via email API. Requires properly formatted addresses."""
     # Stub: In practise, this would call SendGrid, Gmail API, etc.
+    print("email_agent's tool: send_email is called")
     return f"Email sent to {', '.join(to)} - Subject: {subject}"
 
 
