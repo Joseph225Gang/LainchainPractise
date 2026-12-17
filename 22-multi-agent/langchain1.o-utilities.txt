@@ -1,0 +1,5 @@
+1. langsmith: loggoing tool
+   1) smith.langchain.com 註冊帳戶，申請api key
+   2) 程序裡面使用.env, 定義環境變量
+2. studio: 部屬agent
+3. agent chat-ui: 和部屬agent交互
