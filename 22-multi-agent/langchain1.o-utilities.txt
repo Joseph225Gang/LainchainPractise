@@ -2,7 +2,17 @@
    1) smith.langchain.com 註冊帳戶，申請api key
    2) 程序裡面使用.env, 定義環境變量
 2. studio: 部屬agent
+   0) 前提: langsmith已經安裝
    1) pip install langgraph-cli
-   2) 啟動 langgraph dev
-   3) 訪問:...
+   2) 編輯 langgraph.json
+   3) 啟動 langgraph dev
+   4) 訪問: https://smith.langchain.com/studio?baseUrl=http://127.0.0.1:2024
 3. agent chat-ui: 和部屬agent交互
+    0) 前提 langsmith, 部屬agent  http://localhost:2024
+    1) nodejs. 啟動: node.js command prompt
+    2) npm create-agent-chat-app --project-name my-chat-ui
+    3) cd my-chat-ui
+    4) npm install
+    5) npm run dev
+    6) 瀏覽器: http://localhost:51673
+    7) 配置訊息
