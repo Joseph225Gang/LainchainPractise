@@ -4,9 +4,9 @@
 ##pip install deepagents
 
 ### 過程:
-# write_todos, to do list
-# internet_search .... update to do list
-# write_file, 寫報告
+# deepagent 內置工具:write_todos, to do list
+# 用戶定義的工具: internet_search .... update to do list
+# deepagent 內置工具: write_file, 寫報告
 
 
 from deepagents import create_deep_agent
